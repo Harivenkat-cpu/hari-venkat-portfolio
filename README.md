@@ -33,15 +33,15 @@ I enjoy learning new skills and building creative projects.
 Projects included in this portfolio:
 
 ### Python Projects
-- Student Management System
+- Grade calculator
 - ATM Management System
 
 ### Web Development Projects
-- Digital Library Website
-- Online Food Ordering Website
+- Healthcare Website
+- Student Study Portal Website
 
 ### AI-Assisted Project
-- AI-Based Student Study Planner
+- AI-Based Study Buddy Planner
 
 ## 🛠️ Technologies Used
 
@@ -56,7 +56,7 @@ Projects included in this portfolio:
     ├── index.html
     ├── style.css
     ├── README.md
-    ├── projects/
+    ├── projects/python/web/
     ├── docs/
     └── assets/
 
