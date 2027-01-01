@@ -34,7 +34,7 @@ Projects included in this portfolio:
 
 ### Python Projects
 - Grade calculator
-- ATM Management System
+- Attendence Tracker
 
 ### Web Development Projects
 - Healthcare Website
